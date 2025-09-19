@@ -1,0 +1,25 @@
+<Window x:Class="TransparentTodo.ToastNotification"
+            xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+            Title="Toast" Height="50" Width="150"
+            WindowStyle="None"
+            AllowsTransparency="True"
+            Background="Transparent"
+            Topmost="True"
+            ShowInTaskbar="False"
+            ResizeMode="NoResize">
+    
+    <Border Background="#FFE6E6FA"
+            CornerRadius="15"
+            BorderThickness="0">
+        <TextBlock x:Name="MessageText"
+                   Text="消息内容"
+                   FontFamily="SimSun"
+                   FontSize="16"
+                   Foreground="Black"
+                   HorizontalAlignment="Center"
+                   VerticalAlignment="Center"
+                   TextWrapping="Wrap"
+                   TextAlignment="Center"/>
+    </Border>
+</Window>

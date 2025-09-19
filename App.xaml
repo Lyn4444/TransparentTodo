@@ -1,0 +1,30 @@
+<Application x:Class="TransparentTodo.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <!-- 应用图标（矢量）：绿色圆形 + 白色对勾 -->
+        <DrawingImage x:Key="AppIconImage">
+            <DrawingImage.Drawing>
+                <DrawingGroup>
+                    <!-- 背景圆 -->
+                    <GeometryDrawing Brush="#FF4CAF50">
+                        <GeometryDrawing.Geometry>
+                            <EllipseGeometry Center="64,64" RadiusX="64" RadiusY="64"/>
+                        </GeometryDrawing.Geometry>
+                    </GeometryDrawing>
+                    <!-- 对勾 -->
+                    <GeometryDrawing Brush="{x:Null}">
+                        <GeometryDrawing.Geometry>
+                            <!-- 路径点位于128x128坐标系，保证缩放清晰 -->
+                            <PathGeometry Figures="M28,64 L52,86 L100,38"/>
+                        </GeometryDrawing.Geometry>
+                        <GeometryDrawing.Pen>
+                            <Pen Brush="White" Thickness="10" StartLineCap="Round" EndLineCap="Round" LineJoin="Round"/>
+                        </GeometryDrawing.Pen>
+                    </GeometryDrawing>
+                </DrawingGroup>
+            </DrawingImage.Drawing>
+        </DrawingImage>
+    </Application.Resources>
+</Application>
